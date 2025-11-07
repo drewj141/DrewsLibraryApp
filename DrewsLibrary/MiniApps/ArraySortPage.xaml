@@ -1,0 +1,59 @@
+﻿<Page x:Class="DrewsLibrary.MiniApps.ArraySortPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:DrewsLibrary.MiniApps"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="ArraySortPage">
+
+    <Grid Background="#FFBDC3B5">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Top bar -->
+            <RowDefinition Height="*"/>
+            <!-- Main content -->
+        </Grid.RowDefinitions>
+
+        <!-- Title bar -->
+        <DockPanel Grid.Row="0" LastChildFill="True" Margin="10" Height="80">
+            <Button Content="← Home" Width="100" Height="35" Margin="20,0,0,0"
+        VerticalAlignment="Center"
+        DockPanel.Dock="Left"
+        Click="HomeButton_Click"
+        Style="{StaticResource LibraryButtonStyle}"/>
+
+            <Border Width="120" DockPanel.Dock="Right"/>
+
+            <TextBlock Text="Array Sorter" FontSize="48" FontWeight="Bold"
+            Foreground="#FFA7FFC5" HorizontalAlignment="Center" VerticalAlignment="Center"
+            DockPanel.Dock="Top" FontFamily="Cascadia Code SemiLight"/>
+        </DockPanel>
+
+        <!-- Main layout -->
+        <Border Grid.Row="1" CornerRadius="10" Background="#FFE4E0E0" Padding="5" Margin="40,40,40,40" BorderBrush="Black" BorderThickness="1">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="1*"/>
+                    <RowDefinition Height="5*"/>
+                    <RowDefinition Height="1*"/>
+                </Grid.RowDefinitions>
+
+                <Label Grid.Row="0" Content="Enter Array of Integers Seperated by Commas (,) and Hit Sort" HorizontalAlignment="Center" FontWeight="Bold" FontSize="14"/>
+
+                
+                <TextBox Grid.Row="1" x:Name="ArrayBox" TextWrapping="Wrap" MaxLength="3000"/>
+                <Button Grid.Row="2" x:Name="SortButton" Content="Sort" HorizontalAlignment="Center" Width="70" 
+                        VerticalAlignment="Center" Margin="5" Background="#FFA4D6D5" FontWeight="Bold" FontSize="18" Click="SortButton_Click"/>
+                
+                
+            </Grid>
+
+        </Border>
+
+
+
+    </Grid>
+</Page>
